@@ -5,7 +5,7 @@ A curated list of AI-powered tools for ai assistant. Contribute to this list via
 | Tool Name | Description (max 50 chars) | Website |
 |-----------|----------------------------|---------|
 | Algentor | Unleash the Power of Free AI Chat & Content Generation | [https://aigentor.com/](https://aigentor.com/) |
-| Ema | The Universal AI Employee for Every Business Need | [https://www.ema.ai/](https://www.ema.ai/) |
+| Ema | Agentic AI Solutions for HR, IT and Finance | [https://www.ema.ai/](https://www.ema.ai/) |
 | Kognitium | AI Assistant for Powerful Information Discovery & Insights | [https://kognitium.com/](https://kognitium.com/) |
 | ColomboAI | Unleash the Power of AI Search - Personalized Results & More! | [https://colomboai.com/](https://colomboai.com/) |
 | Flot AI | The AI Assistant to Enhance Your Writing & Memory | [https://flot.ai/](https://flot.ai/) |
