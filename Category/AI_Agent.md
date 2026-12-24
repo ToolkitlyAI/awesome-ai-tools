@@ -16,6 +16,7 @@ A curated list of AI-powered tools for ai agent. Contribute to this list via our
 | aiFetchly | Open-source AI agent for business automation | [https://www.aifetchly.com](https://www.aifetchly.com) |
 | Aident Loadout | Remote MCP for agents with 400+ Skills | [https://aident.ai](https://aident.ai) |
 | Orbi | Turns ai-ready GitHub issues into merged PRs | [https://orbi.build/?ref=dir-toolkitly](https://orbi.build/?ref=dir-toolkitly) |
+| Cue by Sophon | Desktop voice dictation and bot-free meeting transcription for macOS and Windows (Free $0 plan · 200 AI credits/day; DeepMind Gemmaverse) | [https://heycue.io](https://heycue.io) |
 
 ## More Resources
 - [Back to Categories](https://github.com/ToolkitlyAI/awesome-ai-tools/blob/master/README.md)
