@@ -307,6 +307,7 @@ Explore our tool categories below:
 - [iOS and iPadOS App](Category/iOS_and_iPadOS_App.md)
 - [macOS AI copilot](Category/macOS_AI_copilot.md)
 - [macOS Tool](Category/macOS_Tool.md)
+- [IPtorch](https://iptorch.com) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ## Contributing
 Want to add a tool or fix a link? Check out our [Contributing Guidelines](CONTRIBUTING.md) to get started.
